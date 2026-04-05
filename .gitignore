@@ -1,0 +1,75 @@
+# ── ENVIRONMENT ──
+.env
+*.env
+.env.*
+
+# ── PYTHON ──
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.pyc
+
+# ── VIRTUAL ENVIRONMENT ──
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# ── FAISS INDEXES (large files, regenerated automatically) ──
+faiss_index_*/
+
+# ── TRANSCRIPTS ──
+transcript.txt
+*.txt
+
+# ── STREAMLIT ──
+.streamlit/secrets.toml
+
+# ── JUPYTER ──
+.ipynb_checkpoints/
+*.ipynb
+
+# ── IDEs ──
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ── OS FILES ──
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ── LOGS ──
+*.log
+logs/
+
+# ── BUILD ──
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ── TESTING ──
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ── MISC ──
+*.bak
+*.tmp
+*.swp
+to_delete.txt
+subtitle_temp*
